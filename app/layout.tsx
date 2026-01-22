@@ -1,3 +1,4 @@
+import "./driver-custom.css";
 import Header from "@/components/header";
 import "./globals.css";
 import { Inter } from "next/font/google";

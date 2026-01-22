@@ -1,0 +1,54 @@
+/* ===== DRIVER.JS FINAL STABLE OVERRIDES ===== */
+
+/* Overlay (keep subtle) */
+.driver-overlay {
+    background: rgba(, 255, 255, 0.35) !important;
+}
+
+/* Target ALL driver popover states */
+.driver-popover,
+.driver-popover.driverjs-theme {
+    background-color: #4c486b !important;
+    color: #d5d8dd !important;
+
+    border-radius: 14px !important;
+    padding: 18px 22px !important;
+
+    /* shadow FIX */
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22) !important;
+
+    /* font FIX */
+    font-family: Cambria, Georgia, "Times New Roman", serif !important;
+    font-size: 16px !important;
+
+    /* prevent Driver.js transforms from killing shadow */
+    transform: none !important;
+}
+
+/* Title */
+.driver-popover-title {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    margin-bottom: 6px !important;
+}
+
+/* Description */
+.driver-popover-description {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+}
+
+/* Footer buttons */
+.driver-popover-footer button {
+    background-color: #111827 !important;
+    color: #ffffff !important;
+
+    border-radius: 8px !important;
+    padding: 6px 14px !important;
+
+    font-family: Cambria, serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+
+    border: none !important;
+}
